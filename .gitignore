@@ -1,0 +1,18 @@
+# Keep local audio and generated outputs out of git.
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.idea/
+.vscode/
+dataset/*
+!dataset/README.md
+!dataset/LICENSE.txt
+!dataset/manifests/
+dataset/manifests/*
+!dataset/manifests/pilot.json
+runs/
+*.pt
+*.sqlite3
+*.tar.gz
+*.part

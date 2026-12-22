@@ -1,0 +1,18 @@
+[
+  {
+    "filters": 128,
+    "depth": 1
+  },
+  {
+    "filters": 128,
+    "depth": 2
+  },
+  {
+    "filters": 128,
+    "depth": 3
+  },
+  {
+    "filters": 128,
+    "depth": 4
+  }
+]
