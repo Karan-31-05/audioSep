@@ -1,0 +1,162 @@
+[
+  {
+    "step": 150,
+    "loss": -0.6507886759440105,
+    "validation_si_sdri_db": 0.6557140350341797,
+    "elapsed_this_session_s": 7.61,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 300,
+    "loss": -0.9629247029622395,
+    "validation_si_sdri_db": 0.8464540839195251,
+    "elapsed_this_session_s": 14.38,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 450,
+    "loss": -1.1526265462239584,
+    "validation_si_sdri_db": 1.1152948141098022,
+    "elapsed_this_session_s": 21.4,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 600,
+    "loss": -1.1675869750976562,
+    "validation_si_sdri_db": 1.1534996032714844,
+    "elapsed_this_session_s": 28.2,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 750,
+    "loss": -1.3083279418945313,
+    "validation_si_sdri_db": 1.5548313856124878,
+    "elapsed_this_session_s": 34.92,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 900,
+    "loss": -1.4365494791666666,
+    "validation_si_sdri_db": 1.6077312231063843,
+    "elapsed_this_session_s": 41.62,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 1050,
+    "loss": -1.5996095784505209,
+    "validation_si_sdri_db": 1.488839030265808,
+    "elapsed_this_session_s": 48.36,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 1200,
+    "loss": -1.8312565104166667,
+    "validation_si_sdri_db": 1.6485929489135742,
+    "elapsed_this_session_s": 54.83,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 1350,
+    "loss": -2.1237799072265626,
+    "validation_si_sdri_db": 1.591318130493164,
+    "elapsed_this_session_s": 61.55,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 1500,
+    "loss": -1.861296183268229,
+    "validation_si_sdri_db": 1.7903190851211548,
+    "elapsed_this_session_s": 68.19,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 1650,
+    "loss": -1.98778564453125,
+    "validation_si_sdri_db": 1.8209128379821777,
+    "elapsed_this_session_s": 74.94,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 1800,
+    "loss": -2.080482381184896,
+    "validation_si_sdri_db": 2.2427492141723633,
+    "elapsed_this_session_s": 81.61,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 1950,
+    "loss": -2.294517822265625,
+    "validation_si_sdri_db": 2.0676145553588867,
+    "elapsed_this_session_s": 88.27,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 2100,
+    "loss": -2.341941121419271,
+    "validation_si_sdri_db": 2.130490303039551,
+    "elapsed_this_session_s": 94.94,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 2250,
+    "loss": -2.356389363606771,
+    "validation_si_sdri_db": 2.216730833053589,
+    "elapsed_this_session_s": 101.33,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 2400,
+    "loss": -2.4884910074869793,
+    "validation_si_sdri_db": 2.3145804405212402,
+    "elapsed_this_session_s": 107.92,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 2550,
+    "loss": -2.2103157552083332,
+    "validation_si_sdri_db": 2.1800808906555176,
+    "elapsed_this_session_s": 114.57,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 2700,
+    "loss": -2.5781211344401043,
+    "validation_si_sdri_db": 2.342714548110962,
+    "elapsed_this_session_s": 121.09,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 2850,
+    "loss": -2.4820906575520834,
+    "validation_si_sdri_db": 2.270465612411499,
+    "elapsed_this_session_s": 127.45,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  },
+  {
+    "step": 3000,
+    "loss": -2.470715128580729,
+    "validation_si_sdri_db": 2.388188362121582,
+    "elapsed_this_session_s": 134.18,
+    "parameters": 116016,
+    "peak_cuda_mib": 104.3
+  }
+]

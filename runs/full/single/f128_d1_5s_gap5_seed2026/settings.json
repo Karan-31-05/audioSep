@@ -1,0 +1,14 @@
+{
+  "profile": "full",
+  "seconds": 5,
+  "max_gap": 5,
+  "steps": 3000,
+  "batch": 4,
+  "every": 150,
+  "valid_cases": 32,
+  "lr": 0.002,
+  "seed": 2026,
+  "depth": 1,
+  "filters": 128,
+  "catalog": "2da3f224c57a1d5d8c677a5484810d07caff1b47e37ccd33bd072a548e567a77"
+}
